@@ -7,7 +7,7 @@ echo "==============================="
 
 # Base directory for Jenkins user
 CF_DIR="/var/lib/jenkins/Cuttlefish"
-IMG_URL="https://storage.googleapis.com/android-build-public/aosp-main/aosp_cf_x86_64_phone-img-12131223.zip"
+IMG_URL="https://storage.googleapis.com/android-build-public/aosp-main/aosp_cf_x86_64_phone-img-14085914.zip"
 HOST_URL="https://storage.googleapis.com/android-cuttlefish/vsoc_x86_64/cvd-host_package.tar.gz"
 
 echo "🧹 Cleaning old setup..."
